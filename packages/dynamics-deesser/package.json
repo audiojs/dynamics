@@ -24,7 +24,7 @@
     "deesser.d.ts"
   ],
   "dependencies": {
-    "@audio/dynamics-compressor": "^0.2.0",
+    "@audio/dynamics-compressor": "^0.4.0",
     "@audio/biquad": "^1.1.0"
   },
   "keywords": [
